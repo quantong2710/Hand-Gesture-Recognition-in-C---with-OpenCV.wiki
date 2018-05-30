@@ -20,4 +20,9 @@ The fifth step is creating a set of hand gestures based on the number of extende
 
 In the last step, I create an authentication system that allows user to create a series of hand gestures as a password to lock the machine. If a user wants to unlock and access the machine again, the user must provide the same series of hand gestures. If the user takes more than four tries, the system will be suspended for 5 seconds. 
 
+![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/sample-3.png)
+![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/sample-german-3.png)
+![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/sample-ok.png)
+
+
 
