@@ -10,7 +10,7 @@ The first step is manipulating the image to subtract background as much as possi
 
 After getting a clear image of the hand, the second step is creating the convex hull and convexity defects for hand recognition. Finding the points of the convex hull and convexity defects are supported by OpenCV functions convexHull() and confexityDefects(). These functions’ details can be found on OpenCV website. Below is an instance of the implementation.
 
-![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/hand4.jpg)
+![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/hand4.png)
 
 The third step is finding the center of the hand palm so we have a more accurate picture of the hand. Based on the distance between the convex hull vertices and the center of the hand palm, we can determine which vertices are fingertips and which vertices are only a part of the palm or adducted fingers. Through this, the number of extended fingers are counted and shown on the screen by OpenCV basic drawing functions. 
 
