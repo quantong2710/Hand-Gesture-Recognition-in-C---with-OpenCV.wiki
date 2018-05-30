@@ -7,6 +7,7 @@ The first step is manipulating the image to subtract background as much as possi
 ![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/hand1.jpg)
 ![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/hand2.jpg)
 ![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/hand3.jpg)
+
 After getting a clear image of the hand, the second step is creating the convex hull and convexity defects for hand recognition. Finding the points of the convex hull and convexity defects are supported by OpenCV functions convexHull() and confexityDefects(). These functions’ details can be found on OpenCV website. Below is an instance of the implementation.
 
 ![](https://github.com/quantong2710/Hand-Gesture-Recognition-in-C---with-OpenCV/blob/master/hand4.jpg)
